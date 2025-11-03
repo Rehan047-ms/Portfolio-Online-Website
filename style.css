@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+.container { max-width: 1280px; margin: auto; padding: 1rem; }
+
+.header {
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  position: sticky; top: 0; z-index: 50;
+}
+
+.flex-container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; }
+.logo { font-size: 1.5rem; font-weight: 700; color: #1f2937; }
+
+.desktop-nav { display: none; gap: 2rem; }
+.desktop-nav a { color: #4b5563; text-decoration: none; }
+.desktop-nav a:hover { color: #10b981; }
+
+.mobile-menu-btn {
+  display: block; font-size: 1.25rem; border: none; background: none; cursor: pointer;
+}
+.mobile-menu {
+  display: none; flex-direction: column; background: #fff;
+  padding: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a { color: #4b5563; padding: 0.5rem 0; text-decoration: none; }
+.mobile-menu a:hover { color: #10b981; }
+
+@media (min-width:768px){
+  .desktop-nav{display:flex;}
+  .mobile-menu-btn{display:none;}
+}
+
+.hero {
+  position: relative; color: #fff; padding: 4rem 0; text-align: center; overflow: hidden;
+}
+.bg-image-container { position: absolute; inset: 0; }
+.bg-image { width: 100%; height: 100%; object-fit: cover; }
+.overlay { position: absolute; inset: 0; background: #000; opacity: 0.5; }
+.hero-content { position: relative; z-index: 10; }
+.hero-content h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 1rem; }
+.hero-content p { font-size: 1.125rem; margin-bottom: 2rem; }
+.cta-button {
+  background: #fff; color: #10b981; padding: 0.75rem 2rem;
+  border-radius: 9999px; font-weight: 700; text-decoration: none;
+}
+
+.section { padding: 4rem 0; }
+.section-title {
+  text-align: center; font-size: 2rem; font-weight: 700;
+  color: #1f2937; margin-bottom: 2rem;
+}
+
+.card-grid, .product-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+@media (min-width:768px){
+  .card-grid{grid-template-columns:repeat(3,1fr);}
+  .product-grid{grid-template-columns:repeat(3,1fr);}
+}
+
+.feature-card, .product-card {
+  background: #fff; border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center; transition: 0.3s;
+}
+.feature-card:hover, .product-card:hover { transform: scale(1.05); }
+
+.icon { font-size: 2rem; color: #10b981; margin-bottom: 1rem; }
+
+.products-section { background: #f3f4f6; border-radius: 1.5rem; }
+
+.product-card img {
+  width: 100%; height: 12rem; object-fit: cover;
+  border-top-left-radius: 1rem; border-top-right-radius: 1rem;
+}
+
+.product-card .content { padding: 1rem; }
+
+.price-buy { display: flex; justify-content: space-between; align-items: center; }
+.price { color: #10b981; font-weight: 700; }
+
+.buy-btn {
+  background: #10b981; color: #fff; padding: 0.5rem 1rem; border: none;
+  border-radius: 9999px; cursor: pointer;
+}
+.buy-btn:hover { background: #059669; }
+
+.cart-btn {
+  position: fixed; bottom: 20px; right: 20px;
+  background: #10b981; color: #fff; border: none;
+  padding: 0.75rem 1.5rem; border-radius: 9999px;
+  font-weight: 700; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.cart-popup {
+  display: none;
+  position: fixed; bottom: 80px; right: 20px;
+  background: #fff; border-radius: 1rem; width: 300px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  padding: 1rem; z-index: 999;
+}
+.cart-popup.open { display: block; }
+
+.cart-item {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;
+}
+.remove-btn {
+  background: #ef4444; color: #fff; border: none;
+  border-radius: 0.5rem; padding: 0.25rem 0.5rem; cursor: pointer;
+}
+.remove-btn:hover { background: #dc2626; }
+
+.contact-form-container {
+  background: #fff; padding: 2rem; border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1); max-width: 600px; margin: auto;
+}
+.form-group { margin-bottom: 1rem; }
+label { display: block; font-weight: 500; margin-bottom: 0.25rem; }
+input, textarea {
+  width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 0.5rem;
+}
+.submit-btn {
+  background: #10b981; color: #fff; border: none; padding: 1rem; width: 100%;
+  border-radius: 9999px; cursor: pointer;
+}
+.submit-btn:hover { background: #059669; }
+
+.footer {
+  background: #1f2937; color: #fff; text-align: center;
+  padding: 2rem; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;
+}

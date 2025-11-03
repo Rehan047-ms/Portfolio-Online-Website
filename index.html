@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gujarat Medicals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="flex-container">
+      <div class="logo">Gujarat Medicals</div>
+      <nav class="desktop-nav">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" id="menu-button">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="bg-image-container">
+    <img src="im.jpg" alt="Medical" class="bg-image">
+    <div class="overlay"></div>
+  </div>
+  <div class="container hero-content">
+    <h1>Your Health, Our Priority</h1>
+    <p>Simple and convenient online medicine ordering for a healthier you.</p>
+    <a href="#contact" class="cta-button">Order Now</a>
+  </div>
+</section>
+
+<section id="products" class="section products-section">
+  <div class="container">
+    <h2 class="section-title">Our Products</h2>
+    <div class="product-grid">
+      <div class="product-card" data-name="Paracetamol" data-price="10">
+        <img src="https://placehold.co/600x400/86efac/000000?text=Paracetamol">
+        <div class="content">
+          <h3>Paracetamol</h3>
+          <div class="price-buy">
+            <span class="price">₹10</span>
+            <button class="buy-btn">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="Amoxicillin" data-price="25">
+        <img src="https://placehold.co/600x400/a5f3fc/000000?text=Amoxicillin">
+        <div class="content">
+          <h3>Amoxicillin</h3>
+          <div class="price-buy">
+            <span class="price">₹25</span>
+            <button class="buy-btn">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-name="Cough Syrup" data-price="60">
+        <img src="https://placehold.co/600x400/d1d5db/000000?text=Cough+Syrup">
+        <div class="content">
+          <h3>Cough Syrup</h3>
+          <div class="price-buy">
+            <span class="price">₹60</span>
+            <button class="buy-btn">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Floating Cart Button -->
+<button class="cart-btn" id="view-cart">🛒 View Cart</button>
+
+<!-- Cart Popup -->
+<div class="cart-popup" id="cart-popup">
+  <h3>Your Cart</h3>
+  <div id="cart-items"></div>
+  <p><strong>Total: ₹<span id="cart-total">0</span></strong></p>
+</div>
+
+<section id="contact" class="section">
+  <div class="container">
+    <div class="contact-form-container">
+      <h2 class="section-title">Place Your Order</h2>
+      <form id="order-form">
+        <div class="form-group"><label>Name</label><input id="name" required></div>
+        <div class="form-group"><label>Phone</label><input id="phone" required></div>
+        <div class="form-group"><label>Address</label><textarea id="address" required></textarea></div>
+        <button class="submit-btn" type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2025 Gujarat Medicals</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
